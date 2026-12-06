@@ -119,3 +119,4 @@ detected_at_utc;status;reference_date;value;detail
 2026-12-03T09:55:55Z;ok;01/12/2026;0.1705;
 2026-12-04T07:04:48Z;ok;02/12/2026;0.1688;
 2026-12-04T16:42:00Z;ok;03/12/2026;0.1388;
+2026-12-06T03:46:00Z;error;;;invalid_json
