@@ -126,3 +126,4 @@ detected_at_utc;status;reference_date;value;detail
 2026-12-10T23:49:37Z;ok;09/12/2026;0.1689;
 2026-12-11T14:10:50Z;ok;10/12/2026;0.1440;
 2026-12-12T23:48:18Z;error;;;http_503
+2026-12-13T12:20:32Z;error;;;http_503
