@@ -138,3 +138,4 @@ detected_at_utc;status;reference_date;value;detail
 2026-12-22T18:55:19Z;ok;21/12/2026;0.1688;
 2026-12-23T13:19:19Z;ok;22/12/2026;0.1688;
 2026-12-23T19:49:46Z;error;;;invalid_json
+2026-12-24T15:29:53Z;ok;23/12/2026;0.1686;
