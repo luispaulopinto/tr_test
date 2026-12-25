@@ -140,3 +140,4 @@ detected_at_utc;status;reference_date;value;detail
 2026-12-23T19:49:46Z;error;;;invalid_json
 2026-12-24T15:29:53Z;ok;23/12/2026;0.1686;
 2026-12-24T21:07:08Z;error;;;invalid_json
+2026-12-25T17:10:57Z;error;;;invalid_json
